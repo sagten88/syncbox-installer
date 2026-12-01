@@ -5,6 +5,7 @@
 Syncbox zet de mail van de ene mailbox over naar de andere: van een IMAP-server naar een andere IMAP-server, een
 Exchange-server of Microsoft 365. Eenmalig, of doorlopend zodat nieuwe mail op de oude mailbox er vanzelf bij komt.
 Syncbox zit in een **gesloten test**. Deze repository bevat alleen het installatiescript; de code zelf is nog privé.
+Meedoen? Meld je aan via [agtenhosting.com/tools/syncbox](https://agtenhosting.com/tools/syncbox/).
 
 ## Installeren
 
