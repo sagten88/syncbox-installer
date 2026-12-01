@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 360" role="img" aria-label="Syncbox: mail overzetten naar een andere mailbox" font-family="'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+  <style>
+    .glow{animation:glow 6s ease-in-out infinite}
+    @keyframes glow{0%,100%{opacity:.45}50%{opacity:.9}}
+    .icon{animation:pop 4s ease-in-out infinite;transform-origin:256px 256px}
+    @keyframes pop{0%,100%{transform:scale(1)}50%{transform:scale(1.04)}}
+    .chip rect{fill:#181b21;stroke:#2c313b}
+    .chip text{fill:#c9ced6}
+    .c1 rect,.c2 rect,.c3 rect,.c4 rect{animation:chip 8s infinite}
+    .c1 text,.c2 text,.c3 text,.c4 text{animation:chipt 8s infinite}
+    .c2 rect,.c2 text{animation-delay:2s}.c3 rect,.c3 text{animation-delay:4s}.c4 rect,.c4 text{animation-delay:6s}
+    @keyframes chip{0%,26%,100%{fill:#181b21;stroke:#2c313b}5%,20%{fill:#221a3d;stroke:#a48bff}}
+    @keyframes chipt{0%,26%,100%{fill:#c9ced6}5%,20%{fill:#cdbfff}}
+    .env{animation:fly 4s ease-in-out infinite;opacity:0}
+    .e2{animation-delay:1.33s}.e3{animation-delay:2.66s}
+    @keyframes fly{0%{transform:translateX(0);opacity:0}12%{opacity:1}80%{opacity:1}100%{transform:translateX(150px);opacity:0}}
+    .bar{animation:bar 8s ease-in-out infinite}
+    @keyframes bar{0%{width:20px}85%,100%{width:330px}}
+    @media (prefers-reduced-motion:reduce){*{animation:none!important}.env{opacity:1}}
+  </style>
+  <defs>
+    <radialGradient id="halo" cx="0.12" cy="0.5" r="0.55">
+      <stop offset="0" stop-color="#a48bff" stop-opacity=".28"/>
+      <stop offset="1" stop-color="#a48bff" stop-opacity="0"/>
+    </radialGradient>
+    <g id="mail"><rect width="34" height="24" rx="4" fill="#f1f2f4"/><path d="M3 4l14 10 14-10" fill="none" stroke="#9aa1ad" stroke-width="2.5" stroke-linejoin="round"/></g>
+  </defs>
+
+  <rect width="1280" height="360" rx="24" fill="#101216"/>
+  <rect class="glow" width="1280" height="360" rx="24" fill="url(#halo)"/>
+
+  <!-- logo -->
+  <g transform="translate(72 100) scale(0.3125)"><g class="icon">
+    <rect width="512" height="512" rx="112" fill="#a48bff"/>
+    <rect x="96" y="136" width="320" height="240" rx="36" fill="#101216"/>
+    <path d="M128 172l128 88 128-88" fill="none" stroke="#3a4050" stroke-width="22" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M150 296h178" stroke="#6fd08c" stroke-width="24" stroke-linecap="round"/>
+    <path d="M304 270l30 26-30 26" fill="none" stroke="#6fd08c" stroke-width="24" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M362 338H184" stroke="#a48bff" stroke-width="24" stroke-linecap="round"/>
+    <path d="M208 312l-30 26 30 26" fill="none" stroke="#a48bff" stroke-width="24" stroke-linecap="round" stroke-linejoin="round"/>
+  </g></g>
+
+  <text x="272" y="182" font-size="88" font-weight="800" fill="#f1f2f4">Syncbox</text>
+  <text x="276" y="228" font-size="28" fill="#9aa1ad">Mail overzetten naar een andere mailbox</text>
+
+  <g font-size="18">
+    <g class="chip c1"><rect x="276" y="258" width="72" height="36" rx="18"/><text x="312" y="282" text-anchor="middle">IMAP</text></g>
+    <g class="chip c2"><rect x="358" y="258" width="104" height="36" rx="18"/><text x="410" y="282" text-anchor="middle">Exchange</text></g>
+    <g class="chip c3"><rect x="472" y="258" width="148" height="36" rx="18"/><text x="546" y="282" text-anchor="middle">Microsoft 365</text></g>
+    <g class="chip c4"><rect x="630" y="258" width="118" height="36" rx="18"/><text x="689" y="282" text-anchor="middle">doorlopend</text></g>
+  </g>
+
+  <!-- bron -> doel -->
+  <g transform="translate(820 48)" font-size="13">
+    <rect width="400" height="264" rx="14" fill="#181b21" stroke="#2c313b" stroke-width="2"/>
+    <g font-family="Menlo, Consolas, monospace" font-size="12">
+      <rect x="20" y="24" width="120" height="120" rx="12" fill="#101216" stroke="#2c313b"/>
+      <text x="80" y="50" text-anchor="middle" fill="#9aa1ad" font-family="'Segoe UI', Roboto, sans-serif" font-size="13">Bron</text>
+      <text x="80" y="128" text-anchor="middle" fill="#c9ced6">mail.oud.nl</text>
+      <rect x="260" y="24" width="120" height="120" rx="12" fill="#101216" stroke="#a48bff"/>
+      <text x="320" y="50" text-anchor="middle" fill="#9aa1ad" font-family="'Segoe UI', Roboto, sans-serif" font-size="13">Doel</text>
+      <text x="320" y="128" text-anchor="middle" fill="#c9ced6">Microsoft 365</text>
+    </g>
+    <use href="#mail" x="63" y="68"/>
+    <use href="#mail" x="303" y="68"/>
+    <g transform="translate(110 72)">
+      <use class="env e1" href="#mail"/>
+      <use class="env e2" href="#mail"/>
+      <use class="env e3" href="#mail"/>
+    </g>
+    <text x="20" y="184" fill="#f1f2f4" font-weight="700" font-family="'Segoe UI', Roboto, sans-serif" font-size="14">Postvak IN → Postvak IN</text>
+    <text x="20" y="206" fill="#9aa1ad" font-family="'Segoe UI', Roboto, sans-serif">Sent → Verzonden items · niets dubbel</text>
+    <rect x="20" y="224" width="360" height="10" rx="5" fill="#101216" stroke="#2c313b"/>
+    <rect class="bar" x="20" y="224" width="330" height="10" rx="5" fill="#a48bff"/>
+  </g>
+</svg>
